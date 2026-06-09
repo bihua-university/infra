@@ -84,10 +84,15 @@
         }:
         {
           overlayAttrs = config.packages;
-          packages = pkgs.lib.packagesFromDirectoryRecursive {
-            inherit (pkgs) callPackage;
-            directory = ./pkgs;
-          };
+          packages =
+            (pkgs.lib.packagesFromDirectoryRecursive {
+              inherit (pkgs) callPackage;
+              directory = ./pkgs;
+            })
+            // (pkgs.lib.packagesFromDirectoryRecursive {
+              inherit (pkgs.python3Packages) callPackage;
+              directory = ./pypkgs;
+            });
         };
 
       systems = [
