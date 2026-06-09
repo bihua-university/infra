@@ -7,7 +7,7 @@
   imports = [ inputs.nix-topology.flakeModule ];
 
   perSystem =
-    { pkgs, lib, ... }:
+    { pkgs, ... }:
     {
       topology.modules = [
         (

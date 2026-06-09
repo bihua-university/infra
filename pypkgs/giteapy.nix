@@ -48,4 +48,3 @@ buildPythonPackage (finalAttrs: {
     maintainers = with lib.maintainers; [ jinser ];
   };
 })
-

@@ -23,7 +23,7 @@ in
   sops.secrets = lib.mkIf cfg.enable {
     qqNumber = {
       owner = cfg.user;
-      group = cfg.group;
+      inherit (cfg) group;
       mode = "0400";
     };
   };

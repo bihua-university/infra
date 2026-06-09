@@ -4,7 +4,7 @@
   fetchFromGitHub,
 }:
 
-buildNpmPackage (finalAttrs: {
+buildNpmPackage (_finalAttrs: {
   pname = "how-to-cook-mcp";
   version = "0-unstable-2026-01-19";
 
