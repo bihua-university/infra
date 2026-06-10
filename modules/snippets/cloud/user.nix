@@ -4,7 +4,10 @@
 }:
 
 {
-  programs.fish.enable = true;
+  programs.fish = {
+    enable = true;
+    package = pkgs.fishMinimal;
+  };
 
   users.users =
     let
@@ -15,12 +18,8 @@
         isNormalUser = true;
         home = "/home/bhu";
         description = "BHU";
-        shell = pkgs.fish;
-        extraGroups = [
-          "wheel"
-          "audio"
-          "networkmanager"
-        ];
+        shell = pkgs.fishMinimal;
+        extraGroups = [ "wheel" ];
         inherit hashedPassword;
         hashedPasswordFile = null;
       };
