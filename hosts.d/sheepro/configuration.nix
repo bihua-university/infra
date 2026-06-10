@@ -8,9 +8,8 @@
   imports = [
     (modulesPath + "/virtualisation/proxmox-lxc.nix")
   ];
-  nix.settings = {
-    sandbox = false;
-  };
+
+  nix.settings.sandbox = false;
   proxmoxLXC = {
     manageNetwork = false;
     privileged = true;
@@ -18,5 +17,5 @@
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
 
-  system.stateVersion = "24.05"; # Did you read the comment?
+  system.stateVersion = "24.05";
 }
