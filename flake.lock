@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1781029810,
-        "narHash": "sha256-+H9476Hi1tyQ+SI4oZ1YRdMbGkBqfdiifn7uap7Gm1U=",
+        "lastModified": 1781044386,
+        "narHash": "sha256-d6J9GV/I0YluEZqOF209veP7k2PfVDt7/TulUHMSgpc=",
         "owner": "maximhq",
         "repo": "bifrost",
-        "rev": "ca212988f50a836954d4b454a9fec7af05affcf4",
+        "rev": "ad34c7893b738ae9247430fd86548b2768e21ad2",
         "type": "github"
       },
       "original": {
