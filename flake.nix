@@ -55,7 +55,7 @@
     };
 
     bifrost = {
-      url = "github:maximhq/bifrost";
+      url = "github:maximhq/bifrost/54ec431";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
