@@ -51,6 +51,7 @@ in
           online-mode = false;
           motd = "GT:NH powered by BHU & made with love";
           max-tick-time = 60 * 1000; # 1 minute
+          allow-flight = true;
         };
         files = {
           config = "${package}/lib/config";
