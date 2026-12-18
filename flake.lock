@@ -1,26 +1,5 @@
 {
   "nodes": {
-    "bifrost": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1780825334,
-        "narHash": "sha256-iLh9NxmEeVMc9aQ0epjcC3jJAfuJ7tuxfq8uikIzk/A=",
-        "owner": "maximhq",
-        "repo": "bifrost",
-        "rev": "54ec431fc5255ff42c36420d88549477e0b33d89",
-        "type": "github"
-      },
-      "original": {
-        "owner": "maximhq",
-        "ref": "54ec431",
-        "repo": "bifrost",
-        "type": "github"
-      }
-    },
     "deploy-rs": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -262,7 +241,6 @@
     },
     "root": {
       "inputs": {
-        "bifrost": "bifrost",
         "deploy-rs": "deploy-rs",
         "devshell": "devshell",
         "disko": "disko",
