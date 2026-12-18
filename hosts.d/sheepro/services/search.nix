@@ -5,7 +5,7 @@
 }:
 
 let
-  enable = true;
+  enable = false;
 
   cfg = config.services.websurfx;
 in
