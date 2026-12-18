@@ -79,6 +79,8 @@ in
             url = "https://github.com/williampierce-hue/pierceskinrestorer/releases/download/v${version}/PierceSkinRestorer-${version}.jar";
             hash = "sha256-/L6B5d0Wkrr+eI6+RqgvDZiEsW294sa9CVtbAlJMRMg=";
           };
+          "mods/worldedit-v0.0.10.jar" =
+            "${pkgs.worldedit-gtnh}/share/java/worldedit-v0.0.10.jar";
         };
       };
   };
