@@ -19,6 +19,15 @@ in
   imports = [ nix-minecraft.nixosModules.minecraft-servers ];
   nixpkgs.overlays = [ nix-minecraft.overlay ];
 
+  # Maintenance Tools
+  environment.systemPackages = lib.mkIf cfg.enable (
+    with pkgs;
+    [
+      tmux
+      unar
+    ]
+  );
+
   networking.firewall = {
     allowedTCPPorts = [ cfg.serverProperties.server-port ];
     allowedUDPPorts = [ cfg.serverProperties.server-port ];
