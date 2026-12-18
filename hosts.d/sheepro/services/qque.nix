@@ -1,6 +1,5 @@
 {
   flake,
-  modules,
   config,
   lib,
   ...
@@ -14,7 +13,6 @@ in
 {
   imports = [
     quasique.nixosModules.default
-    modules.trivial.allowUnfreeList
   ];
   nixpkgs.overlays = [ quasique.overlays.default ];
 
