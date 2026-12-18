@@ -63,7 +63,10 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     printf '\nproject.ext.modVersion = "v${version}"\n' >> build.gradle
   '';
 
-  nativeBuildInputs = [ gradle unzip ];
+  nativeBuildInputs = [
+    gradle
+    unzip
+  ];
 
   preBuild = ''
     cache="$GRADLE_USER_HOME/caches/minecraft/de/oceanlabs/mcp"
@@ -87,9 +90,12 @@ stdenvNoCC.mkDerivation (finalAttrs: {
 
   gradleFlags = [
     "--no-configuration-cache"
-    "-x" "downloadVanillaJars"
-    "-x" "spotlessJava"
-    "-x" "spotlessCheck"
+    "-x"
+    "downloadVanillaJars"
+    "-x"
+    "spotlessJava"
+    "-x"
+    "spotlessCheck"
   ];
   gradleBuildTask = "build";
 
