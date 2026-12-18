@@ -24,11 +24,11 @@ let
 in
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "gt-new-horizons-server";
-  version = "2.9.0-beta-1";
+  version = "2.9.0";
 
   src = fetchzip {
-    url = "https://downloads.gtnewhorizons.com/ServerPacks/betas/GT_New_Horizons_${finalAttrs.version}_Server_Java_17-25.zip";
-    hash = "sha256-Su6ReIezIecmPadEm4jNC21/CbpLvfB6tlZJoPt67Kc=";
+    url = "https://downloads.gtnewhorizons.com/ServerPacks/GT_New_Horizons_${finalAttrs.version}_Server_Java_17-26.zip";
+    hash = "sha256-537pXVsPGLf7JrMGZzLOY3loPugbohNyzUeZQ+KcKOM=";
     stripRoot = false;
   };
 

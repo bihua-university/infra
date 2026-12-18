@@ -30,7 +30,9 @@ in
     dataDir = "/var/lib/minecraft";
     servers.gtnh =
       let
-        package = pkgs.gtnh;
+        package = pkgs.gtnh.override {
+          jre_headless = pkgs.graalvmPackages.graalvm-ce;
+        };
       in
       {
         enable = true;
