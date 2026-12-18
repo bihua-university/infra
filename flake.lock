@@ -212,33 +212,6 @@
         "type": "github"
       }
     },
-    "quasique": {
-      "inputs": {
-        "flake-parts": [
-          "flake-parts"
-        ],
-        "nixpkgs": [
-          "nixpkgs"
-        ],
-        "treefmt-nix": [
-          "treefmt-nix"
-        ]
-      },
-      "locked": {
-        "lastModified": 1778409973,
-        "narHash": "sha256-FbwhG63MILYPCSxShs/iwKE4Zc1y+Gc4oEyfZQvl2lE=",
-        "owner": "jetjinser",
-        "repo": "quasique",
-        "rev": "88a3e15a6eadae8d85efe696499829cf1717f772",
-        "type": "github"
-      },
-      "original": {
-        "owner": "jetjinser",
-        "ref": "update",
-        "repo": "quasique",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
         "deploy-rs": "deploy-rs",
@@ -253,7 +226,6 @@
         "nix-topology": "nix-topology",
         "nixpkgs": "nixpkgs",
         "preservation": "preservation",
-        "quasique": "quasique",
         "sops-nix": "sops-nix",
         "treefmt-nix": "treefmt-nix",
         "zeroclaw": "zeroclaw"

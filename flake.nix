@@ -45,14 +45,6 @@
         flake-utils.follows = "flake-utils";
       };
     };
-    quasique = {
-      url = "github:jetjinser/quasique/update";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-        flake-parts.follows = "flake-parts";
-        treefmt-nix.follows = "treefmt-nix";
-      };
-    };
 
     nix-minecraft = {
       url = "github:Infinidoge/nix-minecraft";
